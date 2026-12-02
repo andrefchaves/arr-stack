@@ -131,7 +131,8 @@ Searches for TV shows, sends download links to qBittorrent/SABnzbd, and organize
 
 1. **Access:** `http://NAS_IP:8989`
 2. **Create admin account** when prompted
-3. **Add Root Folder:** Settings → Media Management → `/data/media/tv`
+3A. **Add Root Folder:** Settings → Media Management → `/data/media/tv`
+3B. **Auto remove if deleted:** Settings → Media Management → ✅ Movies deleted from disk are automatically unmonitored in Sonarr
 4. **Add Download Client(s):** Settings → Download Clients
 
    **qBittorrent (torrents):**
@@ -222,7 +223,8 @@ Searches for movies, sends download links to qBittorrent/SABnzbd, and organizes 
 
 1. **Access:** `http://NAS_IP:7878`
 2. **Create admin account** when prompted
-3. **Add Root Folder:** Settings → Media Management → `/data/media/movies`
+3A. **Add Root Folder:** Settings → Media Management → `/data/media/movies`
+3B. **Auto remove if deleted:** Settings → Media Management → ✅ Movies deleted from disk are automatically unmonitored in Radarr
 4. **Add Download Client(s):** Settings → Download Clients
 
    **qBittorrent (torrents):**
